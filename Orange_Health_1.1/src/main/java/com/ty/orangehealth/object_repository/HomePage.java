@@ -18,7 +18,7 @@ public class HomePage {
 	@FindBy
 	private WebElement testBtn;
 	
-	@FindBy
+	@FindBy(xpath = "//span[contains(text(),'Order')]")
 	private WebElement orderNow;
 	
 	

@@ -3,15 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Cart_Module.Demo">
+      <class name="Order_Now.OrderNowTest">
         <methods>
           <include name="configAC"/>
           <include name="configAS"/>
           <include name="configBC"/>
           <include name="configBS"/>
-          <include name="de"/>
+          <include name="buttonIsDisplyedTest"/>
         </methods>
-      </class> <!-- Cart_Module.Demo -->
+      </class> <!-- Order_Now.OrderNowTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

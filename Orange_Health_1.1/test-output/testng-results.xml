@@ -1,17 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-27T16:21:21 IST" name="Default suite" finished-at="2026-07-27T16:21:21 IST" duration-ms="70">
+  <suite started-at="2026-07-28T17:57:02 IST" name="Default suite" finished-at="2026-07-28T17:57:39 IST" duration-ms="37256">
     <groups>
     </groups>
-    <test started-at="2026-07-27T16:21:21 IST" name="Default test" finished-at="2026-07-27T16:21:21 IST" duration-ms="70">
-      <class name="Cart_Module.Demo">
-        <test-method signature="de()[pri:0, instance:Cart_Module.Demo@40005471]" started-at="2026-07-27T16:21:21 IST" name="de" finished-at="2026-07-27T16:21:21 IST" duration-ms="17" status="PASS">
+    <test started-at="2026-07-28T17:57:02 IST" name="Default test" finished-at="2026-07-28T17:57:39 IST" duration-ms="37256">
+      <class name="Order_Now.OrderNowTest">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:Order_Now.OrderNowTest@7e3181aa]" started-at="2026-07-28T17:57:02 IST" name="configBS" finished-at="2026-07-28T17:57:02 IST" duration-ms="33" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- de -->
-      </class> <!-- Cart_Module.Demo -->
+        </test-method> <!-- configBS -->
+        <test-method is-config="true" signature="configBC(org.testng.xml.XmlTest)[pri:0, instance:Order_Now.OrderNowTest@7e3181aa]" started-at="2026-07-28T17:57:02 IST" name="configBC" finished-at="2026-07-28T17:57:34 IST" duration-ms="32282" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.xml.XmlTest@2f14aebb]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method signature="buttonIsEnableTest()[pri:0, instance:Order_Now.OrderNowTest@7e3181aa]" started-at="2026-07-28T17:57:35 IST" name="buttonIsEnableTest" finished-at="2026-07-28T17:57:36 IST" duration-ms="1271" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- buttonIsEnableTest -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:Order_Now.OrderNowTest@7e3181aa]" started-at="2026-07-28T17:57:36 IST" name="configAC" finished-at="2026-07-28T17:57:39 IST" duration-ms="3585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+        <test-method is-config="true" signature="configAS()[pri:0, instance:Order_Now.OrderNowTest@7e3181aa]" started-at="2026-07-28T17:57:40 IST" name="configAS" finished-at="2026-07-28T17:57:40 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAS -->
+      </class> <!-- Order_Now.OrderNowTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
